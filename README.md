@@ -2,28 +2,15 @@
 
 Este es el repositorio de mi portfolio personal, que muestra algunos de los proyectos en los que he trabajado. Incluye proyectos de desarrollo web, aplicaciones móviles y otros trabajos relevantes.
 
-## Tabla de Contenidos
-- [Características](#características)
-- [Tecnologías Utilizadas](#tecnologías-utilizadas)
-- [Proyectos Destacados](#proyectos-destacados)
-- [Contacto](#contacto)
-
 ## Características
-- Landing Page
-- Secciones detallando habilidades dominantes y trabajos realizados
-- Formulario de contacto
+- Sitio de una sola página, minimalista, en español e inglés (`?lang=en`), con modo oscuro y claro
+- Animaciones de scroll, parallax y brillos, con soporte para "reducir movimiento"
+- El contenido se edita en `src/content.ts`
 
 ## Tecnologías Utilizadas
-- React.js
-- Vite
+- React, TypeScript y Vite
 - TailwindCSS
-- shadcn/ui
-- Embla Carousel
-
-## Proyectos Destacados
-- SG Pharma (https://sgmedicinas.com): Página web de farmacia y drogueria SG Pharma, oriunda de Guatemala.
-- MB Peluqueria (https://mbpeluqueria.vercel.app): Sistema de turnos para salon de peluqueria masculina.
-- Megallón: Sistema administrativo para PyME Alimentaria. Stock de productos, clientes, ventas, ingresos, estadísticas, etc...
+- GSAP (ScrollTrigger) y Lenis
 
 ## Contacto
 - Email: bredicegian@gmail.com o devbredicegian@gmail.com

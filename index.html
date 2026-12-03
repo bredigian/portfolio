@@ -1,15 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./logo.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gianluca Bredice Vivarelli | Portfolio</title>
-    <meta name="title" content="Gianluca Bredice Vivarelli | Portfolio" />
+    <title>Gianluca Bredice Vivarelli | Mobile &amp; Frontend Developer</title>
     <meta
       name="description"
-      content="Soy Gianluca Bredice Vivarelli y este es mi portfolio. Acá te voy a enseñar todo acerca de mi vida como desarrollador. Dónde estudié, cuáles son mis habilidades y que tecnologías utilizo a la hora de trabajar."
+      content="Desarrollador Full Stack especializado en mobile y frontend: React Native, React y TypeScript. Experiencia reciente en fintech y cripto. La Plata, Argentina."
     />
+    <meta name="theme-color" content="#0a0a0b" />
+    <script>
+      // Aplica el tema antes de pintar: la elección guardada o la del sistema.
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark')
+          theme = window.matchMedia('(prefers-color-scheme: light)').matches
+            ? 'light'
+            : 'dark';
+        document.documentElement.dataset.theme = theme;
+        var color = theme === 'light' ? '#f6f5f1' : '#0a0a0b';
+        document.querySelector('meta[name="theme-color"]').content = color;
+      })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -25,7 +42,7 @@
       gtag('config', 'G-X1K7F09RKM');
     </script>
   </head>
-  <body id="body" class="dark bg-primary-foreground">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
